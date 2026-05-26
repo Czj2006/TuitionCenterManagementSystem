@@ -1,0 +1,2 @@
+ST001,Islamic Studies,50
+ST001,History,90

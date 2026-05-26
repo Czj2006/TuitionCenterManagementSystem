@@ -1,0 +1,11 @@
+a,a,a,a,Admin
+b,b2,b2,b2,Receptionist
+c,c,c,c,Tutor
+d,d,d,d,Student
+A001,A001Pw,Ali,0156987654,Admin
+ST001,ST001Pw,Ben Who,0156854686,Student
+ST002,ST002Pw,Muktu,0120122546,Student
+ST003,ST003Pw,Ah Kao,0187564532,Student
+TU001,TU001pw,Manu,0158697523,Tutor
+ST004,ST004Pw,Lim,0154679834,Student
+RE001,RE001Password,Tan Mei Fong,0168754932,Receptionist

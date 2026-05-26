@@ -1,0 +1,8 @@
+ST001,5,250,x,x,x,0,0,0,0,0,0,0,0,0, 2025,active,Malay language, Islamic Studies, Physics, Science, English language
+ST002,5,250,1,1,1,x,x,x,x,x,x,x,x,x,2025,last record,Malay language, Islamic Studies, Physics, Science, English language
+ST003,5,250,x,x,x,0,0,0,0,0,0,0,0,0, 2025,active,History, Physics, Chemistry, Biology, Additional Mathematics
+ST002,2,100,x,x,x,1,0,0,0,0,0,0,0,0,2025,active,Mathematics,Islamic Studies
+ST004,9,450,x,x,x,x,x,x,x,x,x,x,x,x,2025,last record,Malay language, English language, History, Mathematics, Islamic Studies, Moral Education, Science, Additional Mathematics, Physics
+ST004,3,150,x,x,x,0,0,0,0,0,0,0,0,0,2025,active,Science,  Additional Mathematics,  Physics
+ST005,5,250,x,1,1,x,x,x,x,x,x,x,x,x,2025,inactive,Malay language,English language,History,Chinese language,Additional Mathematics
+ST005,5,250,x,x,x,1,0,0,0,0,0,0,0,0,2025,inactive,Malay language,English language,History,Additional Mathematics,Science

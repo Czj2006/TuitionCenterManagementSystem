@@ -1,0 +1,4 @@
+ST001,Ben Who,0156854686,4,Malay language,Islamic Studies,Physics,Science,English language
+ST002,Muktu,0120122546,4,Mathematics,Islamic Studies
+ST003,Ah Kao,0187564532,1,History, Physics, Chemistry, Biology, Additional Mathematics
+ST004,Lim,0154679834,4, Science, Additional Mathematics, Physics

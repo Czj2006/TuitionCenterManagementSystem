@@ -1,0 +1,2 @@
+CLSS001,TU001,Islamic Studies,4,Friday,2pm-4pm
+CLSS002,TU001,Islamic Studies,5,Tuesday,2pm-4pm
